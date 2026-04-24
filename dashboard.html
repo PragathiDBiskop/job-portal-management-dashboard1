@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Portal Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  
+  <h1>Online Job Portal Management Dashboard</h1>
+  <button onclick="logout()">Logout</button>
+
+  <!-- DASHBOARD CARDS -->
+  <div class="stats">
+      <div class="card jobs-card">
+          Total Jobs <br>
+          <span id="totalJobs">0</span>
+      </div>
+
+      <div class="card applicants-card">
+          Total Applicants <br>
+          <span id="totalApplicants">0</span>
+      </div>
+
+      <div class="card status-card">
+          Selected <br>
+          <span id="selectedApplicants">0</span>
+      </div>
+  </div>
+
+  <!-- JOB FORM -->
+  <div class="job-form">
+      <h2>Add Job</h2>
+      <input type="text" id="jobTitle" placeholder="Job Title">
+      <input type="text" id="company" placeholder="Company">
+      <input type="text" id="location" placeholder="Location">
+      <button onclick="addJob()">Add Job</button>
+  </div>
+
+  <!-- APPLICANT FORM -->
+  <div class="applicant-form">
+      <h2>Add Applicant</h2>
+      <input type="text" id="applicantName" placeholder="Applicant Name">
+      <input type="text" id="appliedJob" placeholder="Applied Job">
+
+      <select id="status">
+          <option>Pending</option>
+          <option>Selected</option>
+          <option>Rejected</option>
+      </select>
+
+      <button onclick="addApplicant()">Add Applicant</button>
+  </div>
+
+  <!-- JOB TABLE -->
+  <h2>Job Listings</h2>
+  <table>
+      <thead>
+          <tr>
+              <th>Job Title</th>
+              <th>Company</th>
+              <th>Location</th>
+              <th>Action</th>
+          </tr>
+      </thead>
+      <tbody id="jobList"></tbody>
+  </table>
+
+  <!-- APPLICANT TABLE -->
+  <h2>Applicants</h2>
+  <table>
+      <thead>
+          <tr>
+              <th>Name</th>
+              <th>Job</th>
+              <th>Status</th>
+              <th>Action</th>
+          </tr>
+      </thead>
+      <tbody id="applicantList"></tbody>
+  </table>
+
+  <!-- FOOTER -->
+  <footer>
+      Online Job Portal Management System © 2026
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
